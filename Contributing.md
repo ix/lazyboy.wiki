@@ -9,6 +9,7 @@ Note that not everything here requires a knowledge of Haskell programming!
 
 |Issue| Description | Priority |
 |-----|-------------|----------|
+| [#6](https://github.com/ix/lazyboy/issues/6) | [A register allocator](https://github.com/ix/lazyboy/issues/6) | Very High
 | [#7](https://github.com/ix/lazyboy/issues/7) | [Quirks documentation](#quirks) | High |
 | N/A | [Diagrams backend for 2BPP graphics](#diagrams) | Medium    |
 | [#3](https://github.com/ix/lazyboy/issues/3)  | [Better (more descriptive) error messages](#errors) | Medium |
